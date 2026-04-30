@@ -1,0 +1,18 @@
+# Build artefacts that shouldn't ship to GitHub Pages.
+
+*.bak
+*.bak2
+*.tmp
+
+# macOS
+.DS_Store
+
+# Editor scratch
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python build cache
+__pycache__/
+*.pyc

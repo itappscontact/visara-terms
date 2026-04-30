@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Visara — Terms of Service</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="index,follow" />
+  <meta name="description" content="Visara Terms of Service. Available in English, Turkish, German, Spanish, French and Brazilian Portuguese." />
+  <link rel="canonical" href="https://itappscontact.github.io/visara-terms/" />
+  <link rel="alternate" hreflang="en" href="https://itappscontact.github.io/visara-terms/en/" />
+  <link rel="alternate" hreflang="tr" href="https://itappscontact.github.io/visara-terms/tr/" />
+  <link rel="alternate" hreflang="de" href="https://itappscontact.github.io/visara-terms/de/" />
+  <link rel="alternate" hreflang="es" href="https://itappscontact.github.io/visara-terms/es/" />
+  <link rel="alternate" hreflang="fr" href="https://itappscontact.github.io/visara-terms/fr/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://itappscontact.github.io/visara-terms/pt-br/" />
+  <link rel="alternate" hreflang="x-default" href="https://itappscontact.github.io/visara-terms/en/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" />
+  <style>
+    :root {
+      --bg-primary:   #0B0B10;
+      --bg-secondary: #15151C;
+      --text-primary: #F4F1EA;
+      --text-secondary: #B8B3A8;
+      --accent: #C9A87C;
+      --accent-soft: #FFB6A3;
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, "Helvetica Neue", sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+    }
+    main {
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+    }
+    .brand {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 28px;
+      letter-spacing: -0.01em;
+      margin-bottom: 32px;
+      color: var(--text-primary);
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+      font-weight: 500;
+      font-size: 36px;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0 0 12px;
+    }
+    .lead {
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+    }
+    .langs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .langs a {
+      display: block;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text-primary);
+      text-decoration: none;
+      background: var(--bg-secondary);
+      transition: border-color 120ms ease;
+    }
+    .langs a:hover {
+      border-color: var(--accent);
+      color: var(--accent-soft);
+    }
+    .langs .label {
+      display: block;
+      font-weight: 500;
+      font-size: 16px;
+    }
+    .langs .code {
+      display: block;
+      color: var(--text-secondary);
+      font-size: 13px;
+      margin-top: 2px;
+      font-family: "Geist Mono", ui-monospace, Menlo, Consolas, monospace;
+      letter-spacing: 0.04em;
+    }
+    footer {
+      margin-top: 32px;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    @media (max-width: 420px) {
+      .langs { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script>
+    // Auto-redirect to the visitor's preferred language if it matches one we ship.
+    // Fired before render so the picker is shown only when no auto-match is found
+    // (or when the page is hit with ?stay=1).
+    (function () {
+      try {
+        if (location.search.indexOf('stay=1') !== -1) return;
+        var supported = ["en", "tr", "de", "es", "fr", "pt-br"];
+        var prefs = (navigator.languages || [navigator.language || 'en'])
+          .map(function (l) { return l.toLowerCase(); });
+        for (var i = 0; i < prefs.length; i++) {
+          var p = prefs[i];
+          // try full match first (e.g. pt-br), then language tag (e.g. pt → pt-br fallback)
+          if (supported.indexOf(p) !== -1) {
+            location.replace('./' + p + '/');
+            return;
+          }
+          var base = p.split('-')[0];
+          for (var j = 0; j < supported.length; j++) {
+            if (supported[j].split('-')[0] === base) {
+              location.replace('./' + supported[j] + '/');
+              return;
+            }
+          }
+        }
+      } catch (e) { /* graceful fallback to picker */ }
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <div class="brand">Visara</div>
+    <h1>Terms of Service</h1>
+    <p class="lead">Choose your language</p>
+
+    <div class="langs"><a href="./en/?stay=1"><span class="label">English</span><span class="code">EN</span></a>
+      <a href="./tr/?stay=1"><span class="label">Türkçe</span><span class="code">TR</span></a>
+      <a href="./de/?stay=1"><span class="label">Deutsch</span><span class="code">DE</span></a>
+      <a href="./es/?stay=1"><span class="label">Español</span><span class="code">ES</span></a>
+      <a href="./fr/?stay=1"><span class="label">Français</span><span class="code">FR</span></a>
+      <a href="./pt-br/?stay=1"><span class="label">Português (Brasil)</span><span class="code">PT-BR</span></a></div>
+
+    <footer>
+      Operated by IT Apps · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
