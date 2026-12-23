@@ -1,5 +1,8 @@
 # Visara — Terms of Service (public site)
 
+> **24 December 2026:** only English and Turkish are maintained; `de`, `es`, `fr` and `pt-br` forward to English.
+> The notes below about six languages and a cloud (Gemini) path are out of date.
+
 Public GitHub Pages site backing Visara's Terms of Service link. Served at
 **https://itappscontact.github.io/visara-terms/** once Pages is enabled on
 the `itappscontact/visara-terms` repo.

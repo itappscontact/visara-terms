@@ -39,11 +39,10 @@ SRC = HERE / "src"
 LOCALES = [
     ("en",    "terms.en.md",    "English",              "en"),
     ("tr",    "terms.tr.md",    "Türkçe",               "tr"),
-    ("de",    "terms.de.md",    "Deutsch",              "de"),
-    ("es",    "terms.es.md",    "Español",              "es"),
-    ("fr",    "terms.fr.md",    "Français",             "fr"),
-    ("pt-br", "terms.pt-br.md", "Português (Brasil)",   "pt-BR"),
 ]
+
+# Languages that used to have a page. Their addresses forward to English.
+RETIRED = ["de", "es", "fr", "pt-br"]
 
 
 PAGE_TEMPLATE = """<!doctype html>
@@ -249,7 +248,7 @@ INDEX_TEMPLATE = """<!doctype html>
   <title>Visara — Terms of Service</title>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="robots" content="index,follow" />
-  <meta name="description" content="Visara Terms of Service. Available in English, Turkish, German, Spanish, French and Brazilian Portuguese." />
+  <meta name="description" content="Visara Terms of Service. Available in English and Turkish." />
   <link rel="canonical" href="https://itappscontact.github.io/visara-terms/" />
   {hreflang_tags}
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
@@ -387,7 +386,7 @@ INDEX_TEMPLATE = """<!doctype html>
     <div class="langs">{lang_buttons}</div>
 
     <footer>
-      Operated by IT Apps · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
+      Operated by İsmail Taşpınar (IT Apps) · <a href="mailto:itapps.contact@gmail.com">itapps.contact@gmail.com</a>
     </footer>
   </main>
 </body>
@@ -406,7 +405,7 @@ def render_markdown(md_path: Path) -> str:
     # "Fecha" / "Date" / "Data de vigência" → mark it as .meta.
     html = re.sub(
         r"(<h1[^>]*>.*?</h1>\s*<p)>(\s*<strong>(?:"
-        r"Effective date|Yürürlük tarihi|Gültig ab|Fecha de entrada|"
+        r"Last updated|Son güncelleme|Effective date|Yürürlük tarihi|Gültig ab|Fecha de entrada|"
         r"Date d&#8217;entrée|Date d'entrée|Data de vigência"
         r"))",
         r'\1 class="meta">\2',
@@ -512,6 +511,14 @@ def main() -> None:
     build_index()
     for code, src, _label, html_lang in LOCALES:
         build_locale_page(code, src, html_lang)
+    for code in RETIRED:
+        (HERE / code).mkdir(exist_ok=True)
+        (HERE / code / "index.html").write_text(
+            '<!doctype html><html lang="en"><head><meta charset="utf-8" /><title>Visara</title>'
+            '<meta name="robots" content="noindex" /><meta http-equiv="refresh" content="0; url=../en/" />'
+            '</head><body><a href="../en/">Continue in English</a></body></html>\n',
+            encoding="utf-8",
+        )
     print("Done.")
 
 

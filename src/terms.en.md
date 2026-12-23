@@ -1,240 +1,63 @@
-# Visara — Terms of Service
+# Visara Terms of Use
 
-**Effective date:** 30 April 2026
-**Last updated:** 30 April 2026
-**Operator:** IT Apps (operator of the Visara mobile application)
+**Last updated:** 24 December 2026
+**Operator:** İsmail Taşpınar (IT Apps)
 **Contact:** itapps.contact@gmail.com
 
-These Terms of Service ("**Terms**") form a binding agreement between you ("**you**", "**user**") and **IT Apps** ("**Visara**", "**we**", "**us**") governing your use of the Visara mobile application and any related websites and services (together, the "**Service**"). By creating an account, starting a free trial, making a purchase, or otherwise using the Service, you accept these Terms. If you do not accept them, do not use the Service.
+By using Visara you accept these terms. If you do not accept them, please do not use the app.
 
-Please read these Terms carefully — they include important information about subscriptions, auto-renewal, refunds, disclaimers, limitation of liability, and, where permitted by law, an arbitration and class-action waiver.
+## 1. Who can use Visara
 
----
+You must be at least 18 years old.
 
-## 1. Eligibility and age requirements
+## 2. What Visara does
 
-- You must be **at least 17 years old** to download the Service (as reflected in our App Store and Google Play age rating). If you are under 18, you must also have permission from a parent or legal guardian to create an account and to purchase a subscription.
-- The Service is **not intended for children under 13**. In the European Economic Area, users under 16 (or the lower age set by local law, as low as 13) require parental consent to use the Service.
-- You must have the legal capacity to enter into a binding contract in your jurisdiction.
-- You must not be barred from receiving digital services under the laws of any country that applies to you.
+Visara helps you take a comparable photo each week, follow a short daily care routine and compare your own photos. It shows measurements of a photo, suggests makeup, hair, beard, brow, glasses and colour ideas based on them, and can draw a preview on your photo. It does not grade your appearance and does not promise any change.
 
-If you do not meet these requirements, you must not use the Service, and we may suspend or delete your account.
+Visara is not medical, dermatological or psychological advice. For a health concern, or if thoughts about your appearance weigh on you, talk to a professional.
 
----
+Measurements depend on light, angle and the camera and can be wrong. Style ideas are general suggestions, not rules. Previews are drawings; real products, haircuts and beards will look different. Check the ingredients of a product before you use it.
 
-## 2. What the Service does — and what it doesn't
+## 3. Your photos
 
-Visara is an **AI-assisted self-improvement coach**. You upload a selfie, and the Service generates a score, sub-metrics, and a personalized weekly plan designed to help you pursue grooming, skincare, and style goals.
+Your photos belong to you and stay on your phone. We receive no copy and no licence. Use the app only for photos of yourself. There is no backup: if you delete the app or lose the phone, your photos cannot be restored.
 
-**The Service is informational and for self-improvement guidance only.** It is **not**:
+## 4. Visara Pro
 
-- medical, psychological, dermatological, cosmetic, nutritional, or fitness advice;
-- a diagnosis, prognosis, or treatment recommendation;
-- a substitute for professional consultation with a qualified expert;
-- a guarantee of any physical, romantic, social, or professional outcome.
+- The free version includes your first photo with its full profile the first idea in each style topic, some try-on options and the first days of the plan. Pro includes further photos, comparison, all style ideas and try-on options, the full plan and the weekly summary.
+- Pro is sold as a weekly or yearly subscription or as a one-time lifetime purchase. The price, period and any free trial are shown before you buy and come from the store.
+- Apple or Google charges your store account when you confirm. **Subscriptions renew automatically** for the same period unless you cancel at least 24 hours before the period ends.
+- If you get a free trial, it becomes a paid subscription when it ends unless you cancel at least 24 hours before.
+- Cancel in your store account: on iPhone or iPad, Settings → your name → Subscriptions; on Android, Google Play → Payments & subscriptions. Deleting the app or your data in the app does not cancel a subscription.
+- After cancelling you keep Pro until the end of the period you paid for.
+- "Lifetime" means for as long as Visara is offered. It is tied to the store account used to buy it.
+- Refunds are handled by Apple ([reportaproblem.apple.com](https://reportaproblem.apple.com)) or Google Play under their rules. Your legal rights to withdraw or get a refund are not limited by these terms.
+- If the price of your subscription changes, the store tells you beforehand and asks for your consent where the law or its rules require it.
 
-Scores are a **subjective AI approximation**, not objective truth, and may vary across scans. Do not make major personal, medical, or financial decisions on the basis of Service output. If you are experiencing distress about your appearance, mental health, body image, or mood, please seek support from a qualified professional or a helpline such as the Samaritans (UK / IE), the 988 Suicide & Crisis Lifeline (US), or the equivalent service in your country.
+## 5. Fair use
 
----
+Do not use Visara on photos of other people without their consent, on photos of children, to demean anyone, or to break the law. Do not try to bypass payment or copy the app, except where the law allows it.
 
-## 3. Your account
+## 6. Our rights
 
-You are responsible for:
+The app, its texts and its design belong to İsmail Taşpınar (IT Apps) or his licensors. You may use the app for yourself on your own devices.
 
-- providing accurate information;
-- maintaining the confidentiality of any credentials you use;
-- all activity that happens under your account;
-- notifying us promptly at **itapps.contact@gmail.com** if you suspect unauthorized use.
+## 7. Liability
 
-We may require you to verify your identity or age at any time. We may refuse, suspend, or terminate accounts that violate these Terms, abuse the Service, or pose a risk to us or other users.
+We provide the app with reasonable care but cannot promise that it will always work or be free of errors. As far as the law allows, we are not liable for indirect loss or for loss of photos stored only on your phone, and our total liability is limited to what you paid for Visara in the 12 months before the event. Nothing here limits liability for intent, gross negligence, injury to life or health, or rights that consumers cannot waive.
 
----
+## 8. Ending
 
-## 4. Subscriptions, trials, auto-renewal, and refunds
+You can stop at any time by deleting the app and cancelling your subscription.
 
-### 4.1. Paid subscriptions
+## 9. Law
 
-Parts of the Service require a paid subscription. Current plans and prices are shown in the App before you purchase. Purchases are processed by **Apple** (App Store) or **Google** (Google Play), subject to their terms.
+Turkish law applies. If you are a consumer, the mandatory protections and courts of the country where you live remain available to you. Please write to us first; most problems can be solved by email.
 
-### 4.2. Free trials
+## 10. Apple
 
-A free trial (where offered) automatically converts into a paid subscription at the end of the trial period unless you cancel at least 24 hours before it ends. If you cancel during the trial, you may keep using paid features until the end of the trial period, and you will not be charged.
+If you got Visara from the App Store: these terms are between you and İsmail Taşpınar (IT Apps), not Apple. Apple has no duty to support the app and is not responsible for claims about it. If the app does not meet a warranty, you can tell Apple and Apple may refund the price. Apple and its subsidiaries are third-party beneficiaries and may enforce these terms. You confirm that you are not in an embargoed country or on a restricted party list.
 
-### 4.3. Auto-renewal
+## 11. Changes
 
-**Your subscription automatically renews** at the end of each billing period (weekly, yearly, or as displayed) at the then-current price, unless you cancel at least **24 hours before** the next renewal. Your payment method on file with Apple or Google will be charged automatically.
-
-### 4.4. How to cancel
-
-Cancel at any time through your device:
-
-- **iOS / iPadOS:** Settings → [your Apple ID] → Subscriptions → Visara → Cancel Subscription.
-- **Android:** Google Play Store → menu → Payments & subscriptions → Subscriptions → Visara → Cancel.
-
-Cancellation stops future renewals. Your existing paid period continues until its natural end.
-
-### 4.5. Refunds
-
-Refunds are handled by **Apple** or **Google** under their respective policies; we generally do not issue refunds directly. You may request one through Apple ([reportaproblem.apple.com](https://reportaproblem.apple.com)) or Google Play Help.
-
-**EU / UK / Türkiye statutory withdrawal right.** By starting the digital service (the analysis or unlocking the plan) you expressly consent to immediate performance and acknowledge you lose the statutory right of withdrawal under Directive 2011/83/EU (and equivalents) once performance has begun. You retain all other statutory rights that cannot be waived.
-
-### 4.6. Price changes
-
-We may change prices. If a price change would apply to your existing subscription, we will give you reasonable advance notice and an opportunity to cancel before the change takes effect, as required by applicable law and by Apple/Google.
-
----
-
-## 5. Your content and license to us
-
-You keep all rights in the selfies and other content you submit ("**Your Content**"). Visara analyzes Your Content **entirely on your device** using your operating system's built-in face-detection libraries (Apple Vision on iOS, Google ML Kit on Android). Your Content is **not uploaded** to Visara, IT Apps, or any third party. The license you grant us is therefore limited to displaying Your Content back to you within the App on your own device. This license ends as soon as Your Content is deleted from your device (typically within seconds after the analysis completes, unless you opt in to Progress Comparison, which keeps the image on your device only).
-
-**We do not use Your Content to train any machine-learning model.** We do not sell Your Content.
-
-You represent and warrant that:
-
-- you own or have all necessary rights in Your Content;
-- Your Content is of you (or someone whose written consent you have — typically a person over 18 who has freely consented);
-- Your Content does not depict a child, another identifiable person without their consent, nudity, explicit sexual content, violence, or illegal material;
-- Your use of the Service complies with all applicable laws.
-
-You must not upload faces that are not yours (including scraped images, celebrity photos, or images of minors). We may screen content automatically and reject submissions we believe violate these Terms.
-
----
-
-## 6. Acceptable use
-
-You agree **not to**:
-
-- use the Service to harass, defame, or harm any person;
-- reverse-engineer, decompile, or create derivative works from the Service (except to the extent this restriction is prohibited by applicable law);
-- interfere with, overload, or disrupt the Service or bypass rate limits, security, or ethical filters;
-- use the Service to generate content that shames, ranks, or dehumanizes others;
-- use the Service to provide medical, psychological, cosmetic, or professional advice to others;
-- use the Service in any way that violates export-control, sanctions, anti-discrimination, or data-protection laws;
-- scrape, crawl, or bulk-collect data from the Service;
-- create accounts by automated means or impersonate another person.
-
-We may suspend or terminate your access for any material violation.
-
----
-
-## 7. Our intellectual property
-
-The Visara name, logo, interface, design system, source code, and all accompanying text, graphics, artwork, and marketing are owned by IT Apps or its licensors and are protected by copyright, trademark, and other intellectual-property laws. We grant you a personal, non-exclusive, non-transferable, revocable license to install and use the Service on devices you own or control, solely for your personal, non-commercial use, and subject to these Terms. All rights not expressly granted are reserved.
-
-Open-source components are used under their respective licenses; a list is available in the App under **Settings → Licenses**.
-
----
-
-## 8. Feedback
-
-If you send us ideas, suggestions, or feedback, you grant us a perpetual, royalty-free license to use them without obligation to you. We will not publicly attribute your feedback without your consent.
-
----
-
-## 9. Third-party services
-
-The Service relies on third-party providers — Apple App Store, Google Play, and RevenueCat — for app distribution and subscription management. Your use of those services is governed by their own terms and privacy notices. We are not responsible for third-party services except to the extent required by law.
-
-The on-device face-detection components used by the Service (Apple Vision on iOS, Google ML Kit on Android) run locally on your device and do not transmit data to Apple or Google in connection with your Visara analysis.
-
----
-
-## 10. Disclaimers
-
-EXCEPT TO THE EXTENT PROHIBITED BY LAW:
-
-- THE SERVICE IS PROVIDED **"AS IS"** AND **"AS AVAILABLE"**, WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ACCURACY.
-- WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR THAT ITS OUTPUTS WILL BE ACCURATE, RELIABLE, OR SUITABLE FOR ANY PURPOSE.
-- WE DISCLAIM ANY RESPONSIBILITY FOR DECISIONS YOU MAKE IN RELIANCE ON THE SERVICE.
-
-Statutory consumer-protection rights that cannot be waived (for example, under EU, UK, Turkish, or Australian law) continue to apply.
-
----
-
-## 11. Limitation of liability
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW:
-
-- VISARA AND ITS OFFICERS, EMPLOYEES, AGENTS, AND PROCESSORS ARE NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR LOSS OF PROFITS, REVENUE, DATA, REPUTATION, OR OPPORTUNITY.
-- OUR TOTAL LIABILITY FOR ANY CLAIM ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE IS LIMITED TO THE GREATER OF (A) THE AMOUNT YOU PAID US IN THE 12 MONTHS BEFORE THE EVENT GIVING RISE TO THE CLAIM, OR (B) **USD 50**.
-
-Nothing in these Terms excludes or limits liability that cannot be excluded under applicable law (for example, liability for fraud, personal injury or death caused by negligence, or breaches of mandatory consumer rights).
-
----
-
-## 12. Indemnity
-
-If you use the Service in breach of these Terms, in breach of law, or to infringe the rights of others, you agree to defend, indemnify, and hold harmless IT Apps and its affiliates from any claim, loss, or expense (including reasonable legal fees) arising out of that breach.
-
----
-
-## 13. Termination
-
-You may stop using the Service at any time and delete your account from **Settings → Privacy & data → Delete my data** or by emailing **itapps.contact@gmail.com**.
-
-We may suspend or terminate your access, with or without notice, if you (a) violate these Terms, (b) create a legal, security, or reputational risk for us, or (c) we are required to do so by law. On termination, Sections 5 (final sentence), 7 through 12, 14, 15, and any other Sections that by their nature should survive, will survive.
-
----
-
-## 14. Governing law and dispute resolution
-
-### 14.1. Governing law
-
-These Terms are governed by the laws of the **Republic of Türkiye**, without regard to its conflict-of-laws rules. Mandatory consumer-protection laws of your country of residence continue to apply.
-
-### 14.2. Venue
-
-Subject to Section 14.3, you and we agree that the exclusive venue for any dispute will be the courts of **Istanbul, Türkiye**, unless mandatory local law gives you the right to sue in your home jurisdiction.
-
-### 14.3. Informal resolution first
-
-Before filing a formal claim, you agree to contact us at **itapps.contact@gmail.com** and attempt to resolve the issue for at least 30 days. Most issues can be handled quickly by email.
-
-### 14.4. Class-action waiver (where permitted)
-
-Where permitted by law, you and we agree to resolve disputes individually and not as part of a class, consolidated, or representative action. This waiver does not apply where it is unenforceable under applicable consumer law.
-
-### 14.5. EU / UK / TR consumers
-
-EU consumers may also use the European Commission's [online dispute-resolution platform](https://ec.europa.eu/consumers/odr/). Nothing in this Section limits the mandatory rights of consumers to bring proceedings in their country of residence.
-
----
-
-## 15. Changes to these Terms
-
-We may update these Terms. If a change is material, we will give you reasonable notice through the App, by email, or by posting a notice before the change takes effect. The updated Terms will show a new **"Last updated"** date. If you keep using the Service after the update, you accept the new Terms. If you do not accept, you must stop using the Service and may cancel any subscription.
-
----
-
-## 16. Miscellaneous
-
-- **Entire agreement.** These Terms, together with the Privacy Policy and any plan-specific terms, are the entire agreement between you and us regarding the Service.
-- **Severability.** If any provision is held unenforceable, the rest will remain in effect.
-- **No waiver.** Our failure to enforce a provision is not a waiver of it.
-- **Assignment.** You may not assign these Terms without our consent. We may assign them to an affiliate or successor in connection with a merger, acquisition, or reorganization.
-- **Force majeure.** We are not liable for delays or failures caused by events beyond our reasonable control.
-- **Notices.** We may give notices to you via the App, email, or our website. You must send legal notices to us at **itapps.contact@gmail.com**.
-- **Language.** These Terms are drafted in English. Any translated version is provided for convenience; the English version controls in case of conflict.
-
----
-
-## 17. Apple App Store additional terms
-
-If you downloaded Visara from the Apple App Store, the following also applies:
-
-- These Terms are between you and IT Apps, not Apple. Apple is not responsible for the Service or its content.
-- Apple has no obligation to provide maintenance or support for the Service.
-- If the Service fails to conform to any applicable warranty, you may notify Apple, which may refund the purchase price. To the maximum extent permitted by law, Apple has no other warranty obligation.
-- Apple is not responsible for addressing claims by you or any third party relating to the Service or your possession or use of it.
-- Apple and its subsidiaries are **third-party beneficiaries** of these Terms and may enforce them against you.
-
----
-
-## 18. Contact
-
-**Email:** itapps.contact@gmail.com
-**Operator:** IT Apps — Visara
-
-Questions, concerns, or legal notices? We read every message.
+We may update these terms and will change the date above. Important changes are announced in the app or on this page before they apply. If a translation differs, the English text applies, as far as the law of your country allows.
